@@ -1,0 +1,25 @@
+{
+  "name": "Arne Nyheim Rørleggerservice AS",
+  "short_name": "Arne Nyheim",
+  "description": "Arne Nyheim Rørleggerservice AS er et rørleggerfirma i Østre Gausdal. Ring eller send e-post om rør, vann og avløp.",
+  "lang": "nb",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2f5d3a",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
